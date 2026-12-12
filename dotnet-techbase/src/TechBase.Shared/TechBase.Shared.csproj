@@ -1,0 +1,8 @@
+roject Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>TechBase.Shared</RootNamespace>
+    <AssemblyName>TechBase.Shared</AssemblyName>
+  </PropertyGroup>
+
+</Project>

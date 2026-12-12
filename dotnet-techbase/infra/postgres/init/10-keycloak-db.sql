@@ -1,0 +1,8 @@
+-- 【已废弃 · 不再被挂载】
+--
+-- 旧简易栈把 Keycloak 的库建在业务 Postgres 里（同一容器两个库）。
+-- 现在 Keycloak 用自己的容器 techbase-keycloak-db（见 docker-compose.yml），
+-- 与业务库彻底分开，本文件不再被任何 compose 服务挂载。
+--
+-- 保留文件只是为了不丢历史说明；可以直接删除。
+-- 现行做法：docker-compose.yml 的 keycloak-db 服务 + KC_DB_URL=jdbc:postgresql://keycloak-db:5432/keycloak

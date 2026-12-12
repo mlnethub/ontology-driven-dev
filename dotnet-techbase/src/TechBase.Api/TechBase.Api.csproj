@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>TechBase.Api</RootNamespace>
+    <AssemblyName>TechBase.Api</AssemblyName>
+    <UserSecretsId>techbase-api-dev</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TechBase.Core\TechBase.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\models\**\*.yaml" LinkBase="models" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\models\manifest.json" LinkBase="models" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\migrations\*.sql" LinkBase="migrations" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

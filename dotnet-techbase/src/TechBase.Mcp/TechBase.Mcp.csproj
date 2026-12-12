@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TechBase.Mcp</RootNamespace>
+    <AssemblyName>TechBase.Mcp</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="2.4.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TechBase.Core\TechBase.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\models\**\*.yaml" LinkBase="models" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\models\manifest.json" LinkBase="models" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\migrations\*.sql" LinkBase="migrations" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

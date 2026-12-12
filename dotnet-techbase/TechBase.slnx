@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TechBase.Api/TechBase.Api.csproj" />
+    <Project Path="src/TechBase.Core/TechBase.Core.csproj" />
+    <Project Path="src/TechBase.Data/TechBase.Data.csproj" />
+    <Project Path="src/TechBase.Mcp/TechBase.Mcp.csproj" />
+    <Project Path="src/TechBase.Shared/TechBase.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TechBase.Tests/TechBase.Tests.csproj" />
+  </Folder>
+</Solution>
